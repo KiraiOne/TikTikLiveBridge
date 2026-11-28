@@ -5,8 +5,8 @@
 TikFinity-ге ұқсас жұмыс істейді: скрипт қосылады, ал сіздің оверлейіңіз, ботыңыз немесе сайтыңыз `ws://127.0.0.1:21213` адресіне қосылып, оқиғаларды дайын JSON түрінде алады.
 
 > ⚠️ Бұл ресми TikTok өнімі емес. Ол [TikTokLive](https://github.com/isaackogan/TikTokLive) кітапханасына негізделген.
-Дайын LiveBridge.exe - [жүктеу](https://kirai.space/dw/livebridge.exe) (https://kirai.space/dw/livebridg.exe)
 ---
+Дайын LiveBridge.exe - [жүктеу](https://kirai.space/dw/livebridge.exe) (https://kirai.space/dw/livebridg.exe)
 
 ## Қалай жұмыс істейді
 
